@@ -842,3 +842,29 @@ button.who-chip { border: 0; font-family: inherit; cursor: pointer; color: inher
 .urg-pick button.on { border-color: var(--c); background: color-mix(in srgb, var(--c) 10%, white); font-weight: 700; }
 .vet-home { text-decoration: none; color: inherit; display: block; } .vet-home.urgent { border-color: #e9b4ae; background: #fff7f5; }
 .vq-row input[type=checkbox] { width: 20px; height: 20px; flex: none; margin: 0; } .vq-row > .grow { min-width: 0; }
+
+/* ── Pensions & tarifs ── */
+.info-tabs { margin: 0 0 16px; overflow-x: auto; } .info-tabs .seg { flex-wrap: nowrap; }
+.tarifs .of-sec { margin: 6px 0 22px; } .tarifs .of-sub { margin: -6px 0 10px; font-size: 13px; }
+.of-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.of-grid.credits, .of-grid.prestation { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.offer { display: flex; flex-direction: column; gap: 8px; margin: 0; }
+.offer.off { opacity: .55; }
+.offer .btn { align-self: flex-start; margin-top: auto; }
+.of-h { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.of-h h3 { margin: 0; font-size: 16px; }
+.of-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; }
+.of-price b { font-family: var(--serif); font-size: 26px; color: var(--brown); line-height: 1; }
+.offer.prestation .of-price b, .offer.credits .of-price b { font-size: 21px; }
+.of-tag { font-size: 12px; font-weight: 700; color: #4f8a5b; background: #e6f1e8; border-radius: 99px; padding: 2px 8px; }
+.of-desc { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+.of-current { margin: 0; font-size: 13px; font-weight: 600; color: #4f8a5b; }
+.of-foot { font-size: 12.5px; line-height: 1.5; }
+.orq-box h3 { margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
+.orq-box .of-h { margin-bottom: 6px; align-items: center; }
+.badge-n { background: #c2453d; color: #fff; font-size: 12px; border-radius: 99px; padding: 1px 8px; font-family: inherit; }
+.orq { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.orq:first-of-type { border-top: 0; } .orq .grow { min-width: 0; }
+.orq-note { font-size: 13px; font-style: italic; margin-top: 4px; }
+.orq-ans { font-size: 13px; margin-top: 4px; background: #f4efe7; border-radius: 8px; padding: 5px 8px; }
+.ask-recap { background: #f4efe7; border-radius: 12px; padding: 10px 12px; font-size: 14px; }
