@@ -931,3 +931,11 @@ td.center { text-align: center; }
 .slot-done { color: #4f8a5b; } .slot-done a { font-weight: 600; }
 .nav-badge.inline { display: inline-grid; margin: 0 0 0 4px; vertical-align: 1px; min-width: 18px; height: 18px; font-size: 11px; }
 .sheet-item .nav-badge { margin-left: auto; }
+.version-card p { margin: 4px 0; } .version-card .btn { margin-top: 10px; }
+/* ── Annulations ── */
+.orq-sub.cancel { color: #c2453d; }
+.cancel-ask { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; background: #fdecea; border-radius: 10px; padding: 9px 11px; font-size: 13.5px; }
+.cancel-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.cancel-wait { font-size: 13px; margin-top: 6px; color: var(--muted); }
+.cancel-done { font-size: 13px; margin-top: 6px; color: #c2453d; }
+.cancel-link { display: inline-block; margin-top: 8px; color: #c2453d; font-size: 13px; }
