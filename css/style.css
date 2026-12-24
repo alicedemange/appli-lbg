@@ -914,3 +914,7 @@ a.tel-pill .ic { flex: none; }
 td.center { text-align: center; }
 .cell.self { opacity: .75; }
 .hdot.self { filter: grayscale(.7); opacity: .7; }
+/* ── Venue d'un pro ── */
+.pro-row { align-items: flex-start !important; }
+.pro-note { color: var(--muted); font-style: italic; }
+.pro-list .btn { margin-top: 10px; }
