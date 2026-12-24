@@ -918,3 +918,16 @@ td.center { text-align: center; }
 .pro-row { align-items: flex-start !important; }
 .pro-note { color: var(--muted); font-style: italic; }
 .pro-list .btn { margin-top: 10px; }
+/* ── Créneaux des demandes ── */
+.orq-sub { margin: 14px 0 2px; font-size: 14px; color: var(--navy); }
+.slot-box { display: flex; flex-direction: column; gap: 8px; background: #f4efe7; border-radius: 12px; padding: 12px; }
+.slots-ed { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.slot-ed { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.slot-ed input[type=date] { width: 150px; } .slot-ed input[type=time] { width: 118px; }
+.slot-pick, .slot-todo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.slot-pick b { width: 100%; font-size: 13.5px; }
+.slot-todo span { width: 100%; font-size: 13px; color: #c2453d; }
+.slot-wait, .slot-done { font-size: 13px; margin-top: 6px; color: var(--muted); }
+.slot-done { color: #4f8a5b; } .slot-done a { font-weight: 600; }
+.nav-badge.inline { display: inline-grid; margin: 0 0 0 4px; vertical-align: 1px; min-width: 18px; height: 18px; font-size: 11px; }
+.sheet-item .nav-badge { margin-left: auto; }
