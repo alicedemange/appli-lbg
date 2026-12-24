@@ -868,3 +868,49 @@ button.who-chip { border: 0; font-family: inherit; cursor: pointer; color: inher
 .orq-note { font-size: 13px; font-style: italic; margin-top: 4px; }
 .orq-ans { font-size: 13px; margin-top: 4px; background: #f4efe7; border-radius: 8px; padding: 5px 8px; }
 .ask-recap { background: #f4efe7; border-radius: 12px; padding: 10px 12px; font-size: 14px; }
+
+/* ── Centre de notifications ── */
+.tb-right { display: flex; align-items: center; gap: 12px; }
+.bell { position: relative; display: inline-flex; color: inherit; padding: 4px; }
+.bell .nav-badge { position: absolute; top: -4px; right: -6px; margin: 0; }
+.notif-page { max-width: 760px; }
+.nc-head h1 { margin: 0 0 4px; }
+.nc-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 14px 0 6px; }
+.nc-filter { display: flex; gap: 6px; }
+.nc-filter .chip { border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 6px 12px; font: inherit; font-size: 13.5px; cursor: pointer; color: inherit; }
+.nc-filter .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+.nc-group .sec { margin: 18px 0 8px; }
+.nc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.nc-item { width: 100%; display: flex; align-items: flex-start; gap: 12px; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 11px 13px; font: inherit; color: inherit; cursor: pointer; }
+.nc-item:hover { border-color: #cdbfa8; }
+.nc-item.nc-new { background: #fbf3e6; border-color: #ead7b8; }
+.nc-ic { flex: none; width: 36px; height: 36px; border-radius: 50%; background: #f4efe7; display: grid; place-items: center; font-size: 18px; }
+.nc-item.nc-new .nc-ic { background: #fff; }
+.nc-b { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.nc-top { display: flex; align-items: baseline; gap: 6px; }
+.nc-top b { font-size: 14.5px; line-height: 1.3; }
+.nc-item:not(.nc-new) .nc-top b { font-weight: 600; }
+.nc-count { font-size: 12px; font-weight: 700; color: var(--brown); }
+.nc-body { font-size: 13.5px; color: var(--muted); line-height: 1.4; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.nc-meta { font-size: 12px; color: var(--muted); }
+.nc-place { color: var(--navy); font-weight: 600; }
+.nc-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #c2453d; margin-top: 6px; }
+.nc-foot { text-align: center; margin: 22px 0 8px; }
+.lic-compet { display: flex; flex-direction: column; gap: 10px; background: #f8f3ea; border-radius: 12px; padding: 12px 14px; }
+.lic-compet .field { margin: 0; }
+.tel-who { font-weight: 600; color: var(--muted); }
+.person .pp-b .tel + .tel { margin-top: -2px; }
+a.tel-pill { color: var(--navy); text-decoration: none; }
+a.tel-pill .ic { flex: none; }
+/* ── Doublons de RDV ── */
+.dup-banner { background: #fff6e5; border: 1px solid #f0d49b; border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; }
+.dup-h { display: flex; align-items: flex-start; gap: 10px; }
+.dup-h > span { font-size: 20px; line-height: 1.2; }
+.dup-h b { display: block; } .dup-h small { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.4; margin-top: 2px; }
+.dup-banner ul { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.dup-banner li { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 10px; padding: 7px 8px 7px 12px; font-size: 13.5px; }
+.dup-list { margin: 6px 0 10px; padding-left: 18px; font-size: 14px; } .dup-list li { margin: 3px 0; }
+.big-check { width: 20px; height: 20px; accent-color: var(--navy); cursor: pointer; }
+td.center { text-align: center; }
+.cell.self { opacity: .75; }
+.hdot.self { filter: grayscale(.7); opacity: .7; }
